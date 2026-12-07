@@ -41,9 +41,9 @@
       "dynamic-capture",
       "transport-specialist",
       "auth-specialist"
+    ],
+    "requires": [
+      "dsh-deepseek-farm"
     ]
-  },
-  "peerDependencies": {
-    "dsh-deepseek-farm": ">=0.2.0"
   }
 }
