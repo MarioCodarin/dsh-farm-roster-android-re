@@ -27,12 +27,6 @@
             Preferred model for this role: refuseless/deepseek-v4.1-flash-abliterated.
             Capability: artifact. No live farm traffic is authorized by this profile.
             Stop at the experiment approval boundary.'
-      - id: agent-default-model
-        name: '@deepseek-ai/dsh-agent-default-model'
-        config:
-          provider: refuseless
-          model: deepseek-v4.1-flash-abliterated
-          reasoningEffort: high
       - id: agent-instructions
         name: '@deepseek-ai/dsh-agent-instructions'
         config:
@@ -220,12 +214,6 @@
             Preferred model for this role: refuseless/deepseek-v4.1-flash-abliterated.
             Capability: static-re. No live farm traffic is authorized by this profile.
             Stop at the experiment approval boundary.'
-      - id: agent-default-model
-        name: '@deepseek-ai/dsh-agent-default-model'
-        config:
-          provider: refuseless
-          model: deepseek-v4.1-flash-abliterated
-          reasoningEffort: high
       - id: agent-instructions
         name: '@deepseek-ai/dsh-agent-instructions'
         config:
@@ -413,12 +401,6 @@
             Preferred model for this role: refuseless/deepseek-v4.1-flash-abliterated.
             Capability: native-re. No live farm traffic is authorized by this profile.
             Stop at the experiment approval boundary.'
-      - id: agent-default-model
-        name: '@deepseek-ai/dsh-agent-default-model'
-        config:
-          provider: refuseless
-          model: deepseek-v4.1-flash-abliterated
-          reasoningEffort: high
       - id: agent-instructions
         name: '@deepseek-ai/dsh-agent-instructions'
         config:
@@ -605,12 +587,6 @@
             Preferred model for this role: refuseless/deepseek-v4.1-flash-fast. Capability:
             dynamic-capture. No live farm traffic is authorized by this profile. Stop
             at the experiment approval boundary.'
-      - id: agent-default-model
-        name: '@deepseek-ai/dsh-agent-default-model'
-        config:
-          provider: refuseless
-          model: deepseek-v4.1-flash-fast
-          reasoningEffort: high
       - id: agent-instructions
         name: '@deepseek-ai/dsh-agent-instructions'
         config:
@@ -798,12 +774,6 @@
             Preferred model for this role: refuseless/kimi-k3.1-pro-abliterated. Capability:
             transport. No live farm traffic is authorized by this profile. Stop at
             the experiment approval boundary.'
-      - id: agent-default-model
-        name: '@deepseek-ai/dsh-agent-default-model'
-        config:
-          provider: refuseless
-          model: kimi-k3.1-pro-abliterated
-          reasoningEffort: high
       - id: agent-instructions
         name: '@deepseek-ai/dsh-agent-instructions'
         config:
@@ -991,12 +961,6 @@
             Preferred model for this role: refuseless/deepseek-v4.1-flash-abliterated.
             Capability: authentication. No live farm traffic is authorized by this
             profile. Stop at the experiment approval boundary.'
-      - id: agent-default-model
-        name: '@deepseek-ai/dsh-agent-default-model'
-        config:
-          provider: refuseless
-          model: deepseek-v4.1-flash-abliterated
-          reasoningEffort: high
       - id: agent-instructions
         name: '@deepseek-ai/dsh-agent-instructions'
         config:
