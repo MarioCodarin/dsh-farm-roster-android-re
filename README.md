@@ -7,10 +7,14 @@ This roster pack owns the `android-re` agent family. Every preset keeps peer del
 ## Install
 
 ```sh
-dsh plugin --profile <profile> add ./farm-roster-android-re
+# from a standalone clone of this package
+dsh plugin --profile <profile> add .
+
+# from the monorepo root
+dsh plugin --profile <profile> add ./plugins/farm-roster-android-re
 ```
 
-Or link it from this checkout and list `dsh-farm-roster-android-re` in `dsh.profile.bundles`.
+Roster packages also require `dsh-deepseek-farm` in the same profile.
 
 ## Generated files
 
