@@ -1,0 +1,46 @@
+{
+  "name": "dsh-farm-roster-android-re",
+  "version": "0.1.0",
+  "description": "Android artifact, static, native, dynamic, transport and authentication presets",
+  "type": "module",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MarioCodarin/dsh-farm-roster-android-re.git"
+  },
+  "files": [
+    "patches",
+    "README.md",
+    "LICENSE",
+    "scripts"
+  ],
+  "scripts": {
+    "test": "node scripts/verify.mjs"
+  },
+  "devDependencies": {
+    "yaml": "^2.8.0"
+  },
+  "engines": {
+    "dsh": ">=0.2.0 <0.3.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": [
+        "patches/roster.yml"
+      ]
+    }
+  },
+  "farmPlugin": {
+    "kind": "roster",
+    "generated": true,
+    "pack": "android-re",
+    "agents": [
+      "artifact-triage",
+      "static-re",
+      "native-re",
+      "dynamic-capture",
+      "transport-specialist",
+      "auth-specialist"
+    ]
+  }
+}
