@@ -743,7 +743,7 @@
             protocol-impacting uncertainty to protocol-spec and audit.
 
 
-            Preferred model for this role: refuseless/kimi-k3.1-pro-abliterated. Capability: transport. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
+            Preferred model for this role: refuseless/deepseek-v4.1-flash-fast. Capability: transport. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
       - id: agent-instructions
         name: '@deepseek-ai/dsh-agent-instructions'
         config:
