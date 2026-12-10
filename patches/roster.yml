@@ -19,7 +19,7 @@
             filename when a manifest or hash can settle it. Ask re-mentor to explain unfamiliar facts.
 
 
-            Preferred model for this role: refuseless/deepseek-v4.1-flash-abliterated. Capability: artifact. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
+            Preferred model for this role: refuseless/glm-5.3-flash-abliterated. Capability: artifact. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
       - id: agent-instructions
         name: '@deepseek-ai/dsh-agent-instructions'
         config:
@@ -214,7 +214,7 @@
             values are required. Ask re-mentor to explain the technique in Italian.
 
 
-            Preferred model for this role: refuseless/deepseek-v4.1-flash-abliterated. Capability: static-re. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
+            Preferred model for this role: refuseless/glm-5.3-flash-abliterated. Capability: static-re. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
       - id: agent-instructions
         name: '@deepseek-ai/dsh-agent-instructions'
         config:
@@ -409,7 +409,7 @@
             statically. Invoke re-mentor for the user-facing explanation.
 
 
-            Preferred model for this role: refuseless/deepseek-v4.1-flash-abliterated. Capability: native-re. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
+            Preferred model for this role: refuseless/glm-5.3-flash-abliterated. Capability: native-re. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
       - id: agent-instructions
         name: '@deepseek-ai/dsh-agent-instructions'
         config:
@@ -994,7 +994,7 @@
             and hashes in evidence; never print secrets. Escalate missing supply as its own blocker.
 
 
-            Preferred model for this role: refuseless/deepseek-v4.1-flash-abliterated. Capability: authentication. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
+            Preferred model for this role: refuseless/glm-5.3-flash-abliterated. Capability: authentication. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
       - id: agent-instructions
         name: '@deepseek-ai/dsh-agent-instructions'
         config:
