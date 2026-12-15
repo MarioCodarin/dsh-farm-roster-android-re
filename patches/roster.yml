@@ -26,8 +26,6 @@
           maxBytes: 65536
       - id: time-context
         name: '@deepseek-ai/dsh-time-context'
-      - id: working-directory
-        name: '@deepseek-ai/dsh-tool-working-directory'
       - id: tool-bash
         name: '@deepseek-ai/dsh-tool-bash'
       - id: tool-pwsh
@@ -213,8 +211,6 @@
           maxBytes: 65536
       - id: time-context
         name: '@deepseek-ai/dsh-time-context'
-      - id: working-directory
-        name: '@deepseek-ai/dsh-tool-working-directory'
       - id: tool-bash
         name: '@deepseek-ai/dsh-tool-bash'
       - id: tool-pwsh
@@ -400,8 +396,6 @@
           maxBytes: 65536
       - id: time-context
         name: '@deepseek-ai/dsh-time-context'
-      - id: working-directory
-        name: '@deepseek-ai/dsh-tool-working-directory'
       - id: tool-bash
         name: '@deepseek-ai/dsh-tool-bash'
       - id: tool-pwsh
@@ -587,8 +581,6 @@
           maxBytes: 65536
       - id: time-context
         name: '@deepseek-ai/dsh-time-context'
-      - id: working-directory
-        name: '@deepseek-ai/dsh-tool-working-directory'
       - id: tool-bash
         name: '@deepseek-ai/dsh-tool-bash'
       - id: tool-pwsh
@@ -774,8 +766,6 @@
           maxBytes: 65536
       - id: time-context
         name: '@deepseek-ai/dsh-time-context'
-      - id: working-directory
-        name: '@deepseek-ai/dsh-tool-working-directory'
       - id: tool-bash
         name: '@deepseek-ai/dsh-tool-bash'
       - id: tool-pwsh
@@ -961,8 +951,6 @@
           maxBytes: 65536
       - id: time-context
         name: '@deepseek-ai/dsh-time-context'
-      - id: working-directory
-        name: '@deepseek-ai/dsh-tool-working-directory'
       - id: tool-bash
         name: '@deepseek-ai/dsh-tool-bash'
       - id: tool-pwsh
