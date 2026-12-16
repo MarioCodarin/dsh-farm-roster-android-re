@@ -19,7 +19,7 @@
             filename when a manifest or hash can settle it. Ask re-mentor to explain unfamiliar facts.
 
 
-            Preferred model for this role: orcarouter/orca/orcacyber-flash-1.0. Capability: artifact. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
+            Preferred model for this role: orcarouter/deepseek/deepseek-v4.1-flash-1214. Capability: artifact. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
       - id: agent-instructions
         name: '@deepseek-ai/dsh-agent-instructions'
         config:
@@ -63,6 +63,7 @@
         - id: compaction-basic
           name: '@deepseek-ai/dsh-compaction-basic'
           config:
+            thresholdRatio: 0.5
             modelPolicies:
             - provider: orcarouter
               model: deepseek/deepseek-v4.1-flash-1214
@@ -73,9 +74,9 @@
         - id: tool-result-pruner
           name: '@deepseek-ai/dsh-compaction-tool-result-pruner'
           config:
-            thresholdChars: 8192
-            headChars: 4096
-            tailChars: 1024
+            thresholdChars: 4096
+            headChars: 2048
+            tailChars: 512
       - id: delegation
         name: cordis:group
         group: true
@@ -115,7 +116,7 @@
             - plugin-guardian
             - evidence-auditor
             - re-mentor
-            maxDepth: 12
+            maxDepth: 3
         - id: tool-workflow
           name: '@deepseek-ai/dsh-tool-workflow'
           disabled: true
@@ -204,7 +205,7 @@
             values are required. Ask re-mentor to explain the technique in Italian.
 
 
-            Preferred model for this role: orcarouter/orca/orcacyber-flash-1.0. Capability: static-re. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
+            Preferred model for this role: orcarouter/deepseek/deepseek-v4.1-flash-1214. Capability: static-re. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
       - id: agent-instructions
         name: '@deepseek-ai/dsh-agent-instructions'
         config:
@@ -248,6 +249,7 @@
         - id: compaction-basic
           name: '@deepseek-ai/dsh-compaction-basic'
           config:
+            thresholdRatio: 0.5
             modelPolicies:
             - provider: orcarouter
               model: deepseek/deepseek-v4.1-flash-1214
@@ -258,9 +260,9 @@
         - id: tool-result-pruner
           name: '@deepseek-ai/dsh-compaction-tool-result-pruner'
           config:
-            thresholdChars: 8192
-            headChars: 4096
-            tailChars: 1024
+            thresholdChars: 4096
+            headChars: 2048
+            tailChars: 512
       - id: delegation
         name: cordis:group
         group: true
@@ -300,7 +302,7 @@
             - plugin-guardian
             - evidence-auditor
             - re-mentor
-            maxDepth: 12
+            maxDepth: 3
         - id: tool-workflow
           name: '@deepseek-ai/dsh-tool-workflow'
           disabled: true
@@ -389,7 +391,7 @@
             statically. Invoke re-mentor for the user-facing explanation.
 
 
-            Preferred model for this role: orcarouter/orca/orcacyber-flash-1.0. Capability: native-re. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
+            Preferred model for this role: orcarouter/deepseek/deepseek-v4.1-flash-1214. Capability: native-re. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
       - id: agent-instructions
         name: '@deepseek-ai/dsh-agent-instructions'
         config:
@@ -433,6 +435,7 @@
         - id: compaction-basic
           name: '@deepseek-ai/dsh-compaction-basic'
           config:
+            thresholdRatio: 0.5
             modelPolicies:
             - provider: orcarouter
               model: deepseek/deepseek-v4.1-flash-1214
@@ -443,9 +446,9 @@
         - id: tool-result-pruner
           name: '@deepseek-ai/dsh-compaction-tool-result-pruner'
           config:
-            thresholdChars: 8192
-            headChars: 4096
-            tailChars: 1024
+            thresholdChars: 4096
+            headChars: 2048
+            tailChars: 512
       - id: delegation
         name: cordis:group
         group: true
@@ -485,7 +488,7 @@
             - plugin-guardian
             - evidence-auditor
             - re-mentor
-            maxDepth: 12
+            maxDepth: 3
         - id: tool-workflow
           name: '@deepseek-ai/dsh-tool-workflow'
           disabled: true
@@ -618,6 +621,7 @@
         - id: compaction-basic
           name: '@deepseek-ai/dsh-compaction-basic'
           config:
+            thresholdRatio: 0.5
             modelPolicies:
             - provider: orcarouter
               model: deepseek/deepseek-v4.1-flash-1214
@@ -628,9 +632,9 @@
         - id: tool-result-pruner
           name: '@deepseek-ai/dsh-compaction-tool-result-pruner'
           config:
-            thresholdChars: 8192
-            headChars: 4096
-            tailChars: 1024
+            thresholdChars: 4096
+            headChars: 2048
+            tailChars: 512
       - id: delegation
         name: cordis:group
         group: true
@@ -670,7 +674,7 @@
             - plugin-guardian
             - evidence-auditor
             - re-mentor
-            maxDepth: 12
+            maxDepth: 3
         - id: tool-workflow
           name: '@deepseek-ai/dsh-tool-workflow'
           disabled: true
@@ -803,6 +807,7 @@
         - id: compaction-basic
           name: '@deepseek-ai/dsh-compaction-basic'
           config:
+            thresholdRatio: 0.5
             modelPolicies:
             - provider: orcarouter
               model: deepseek/deepseek-v4.1-flash-1214
@@ -813,9 +818,9 @@
         - id: tool-result-pruner
           name: '@deepseek-ai/dsh-compaction-tool-result-pruner'
           config:
-            thresholdChars: 8192
-            headChars: 4096
-            tailChars: 1024
+            thresholdChars: 4096
+            headChars: 2048
+            tailChars: 512
       - id: delegation
         name: cordis:group
         group: true
@@ -855,7 +860,7 @@
             - plugin-guardian
             - evidence-auditor
             - re-mentor
-            maxDepth: 12
+            maxDepth: 3
         - id: tool-workflow
           name: '@deepseek-ai/dsh-tool-workflow'
           disabled: true
@@ -944,7 +949,7 @@
             and hashes in evidence; never print secrets. Escalate missing supply as its own blocker.
 
 
-            Preferred model for this role: orcarouter/orca/orcacyber-flash-1.0. Capability: authentication. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
+            Preferred model for this role: orcarouter/deepseek/deepseek-v4.1-flash-1214. Capability: authentication. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
       - id: agent-instructions
         name: '@deepseek-ai/dsh-agent-instructions'
         config:
@@ -988,6 +993,7 @@
         - id: compaction-basic
           name: '@deepseek-ai/dsh-compaction-basic'
           config:
+            thresholdRatio: 0.5
             modelPolicies:
             - provider: orcarouter
               model: deepseek/deepseek-v4.1-flash-1214
@@ -998,9 +1004,9 @@
         - id: tool-result-pruner
           name: '@deepseek-ai/dsh-compaction-tool-result-pruner'
           config:
-            thresholdChars: 8192
-            headChars: 4096
-            tailChars: 1024
+            thresholdChars: 4096
+            headChars: 2048
+            tailChars: 512
       - id: delegation
         name: cordis:group
         group: true
@@ -1040,7 +1046,7 @@
             - plugin-guardian
             - evidence-auditor
             - re-mentor
-            maxDepth: 12
+            maxDepth: 3
         - id: tool-workflow
           name: '@deepseek-ai/dsh-tool-workflow'
           disabled: true
