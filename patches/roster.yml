@@ -207,6 +207,15 @@
             - mesh
             - models
             - review
+            farm-run:
+            - core
+            - mesh
+            - models
+            - quality
+            - improve
+            - approval
+            - mentor
+            - review
   - id: preset-static-re
     name: '@deepseek-ai/dsh-agent-preset'
     config:
@@ -413,6 +422,15 @@
             - mesh
             - models
             - review
+            farm-run:
+            - core
+            - mesh
+            - models
+            - quality
+            - improve
+            - approval
+            - mentor
+            - review
   - id: preset-native-re
     name: '@deepseek-ai/dsh-agent-preset'
     config:
@@ -618,6 +636,15 @@
             - core
             - mesh
             - models
+            - review
+            farm-run:
+            - core
+            - mesh
+            - models
+            - quality
+            - improve
+            - approval
+            - mentor
             - review
   - id: preset-dynamic-capture
     name: '@deepseek-ai/dsh-agent-preset'
@@ -827,6 +854,15 @@
             - mesh
             - models
             - review
+            farm-run:
+            - core
+            - mesh
+            - models
+            - quality
+            - improve
+            - approval
+            - mentor
+            - review
   - id: preset-transport-specialist
     name: '@deepseek-ai/dsh-agent-preset'
     config:
@@ -1033,6 +1069,15 @@
             - mesh
             - models
             - review
+            farm-run:
+            - core
+            - mesh
+            - models
+            - quality
+            - improve
+            - approval
+            - mentor
+            - review
   - id: preset-auth-specialist
     name: '@deepseek-ai/dsh-agent-preset'
     config:
@@ -1238,4 +1283,13 @@
             - core
             - mesh
             - models
+            - review
+            farm-run:
+            - core
+            - mesh
+            - models
+            - quality
+            - improve
+            - approval
+            - mentor
             - review
